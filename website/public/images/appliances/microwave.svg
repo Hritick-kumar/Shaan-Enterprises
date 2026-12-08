@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F5F0"/>
+      <stop offset="100%" stop-color="#E6E1D6"/>
+    </linearGradient>
+    <linearGradient id="chassis" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#353F4E"/>
+      <stop offset="100%" stop-color="#171E29"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)"/>
+  <ellipse cx="100" cy="154" rx="64" ry="9" fill="#0F1F38" opacity="0.18"/>
+  <rect x="30" y="54" width="140" height="94" rx="8" fill="url(#chassis)" stroke="#0F1F38" stroke-width="2"/>
+  <rect x="40" y="66" width="84" height="70" rx="4" fill="#0D131D" stroke="#586475" stroke-width="2"/>
+  <path d="M46 74 L92 74 L58 130 L46 130 Z" fill="#FFFFFF" opacity="0.1"/>
+  <path d="M74 106 Q82 96 90 106" stroke="#E3A857" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <rect x="134" y="68" width="26" height="16" rx="2" fill="#0A192F"/>
+  <text x="147" y="80" font-family="monospace" font-size="10" fill="#4ADE80" text-anchor="middle">02:30</text>
+  <circle cx="147" cy="108" r="9" fill="#B8C2D0"/>
+  <circle cx="147" cy="128" r="5" fill="#B85028"/>
+</svg>
