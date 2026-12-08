@@ -3,23 +3,21 @@ import {
   Refrigerator,
   Waves,
   Microwave,
-  Tv,
   Droplets,
   Flame,
   Fan,
-  CookingPot,
+  Speaker,
   Wrench,
 } from 'lucide-react';
 
 export const ICON_MAP = {
   ac: Wind,
+  'air-cooler': Fan,
   refrigerator: Refrigerator,
   'washing-machine': Waves,
   microwave: Microwave,
-  'led-tv': Tv,
-  'water-purifier': Droplets,
   geyser: Flame,
-  'air-cooler': Fan,
-  'electric-chimney': CookingPot,
+  'water-purifier': Droplets,
+  speaker: Speaker,
   'other-appliances': Wrench,
 };

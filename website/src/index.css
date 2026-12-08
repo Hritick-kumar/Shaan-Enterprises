@@ -6,6 +6,10 @@
     scroll-behavior: smooth;
   }
 
+  .font-display {
+    font-family: 'DM Serif Display', Georgia, serif;
+  }
+
   .font-mono-tech {
     font-family: 'IBM Plex Mono', monospace;
   }

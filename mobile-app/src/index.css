@@ -6,12 +6,15 @@
     -webkit-tap-highlight-color: transparent;
   }
 
+  .font-display {
+    font-family: 'DM Serif Display', Georgia, serif;
+  }
+
   .font-mono-tech {
     font-family: 'IBM Plex Mono', monospace;
   }
 }
 
-/* Hide scrollbars inside mobile viewport for clean native feel */
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
